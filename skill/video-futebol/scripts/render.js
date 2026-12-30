@@ -1,0 +1,17 @@
+// node render.js PASTA_DO_VIDEO lista            -> cenas, tempos e avisos
+// node render.js PASTA_DO_VIDEO foto 3.2 a.jpg   -> um quadro
+// node render.js PASTA_DO_VIDEO video [1.0]      -> partes de 10 s em saida/partes (retomável) e saida/mudo.mp4. 1.0 = 1080p, .6667 = 720p
+const {chromium}=require('playwright'),{spawn,execFileSync}=require('child_process'),fs=require('fs'),http=require('http'),path=require('path'),os=require('os');
+const [P0,modo='lista',a,b]=process.argv.slice(2);const P=path.resolve(P0),O=P+'/saida';fs.mkdirSync(O+'/partes',{recursive:true});
+const tipo={'.html':'text/html','.js':'text/javascript','.png':'image/png','.jpg':'image/jpeg','.json':'application/json'};
+(async()=>{const srv=http.createServer((q,r)=>{const f=path.normalize(path.join(P,decodeURIComponent(q.url.split('?')[0])));if(!f.startsWith(P+path.sep)||!fs.existsSync(f)){r.statusCode=404;return r.end()}r.setHeader('content-type',tipo[path.extname(f)]||'application/octet-stream');fs.createReadStream(f).pipe(r)}).listen(0,'127.0.0.1');await new Promise(r=>srv.once('listening',r));
+let erros=0;const abre=async()=>{const n=await chromium.launch(process.env.CHROMIUM?{executablePath:process.env.CHROMIUM}:{}),p=await n.newPage();p.on('pageerror',e=>{erros++;console.log('ERRO',e.message)});p.on('console',m=>m.text().startsWith('AVISO')&&modo=='lista'&&console.log(m.text()));await p.goto(`http://127.0.0.1:${srv.address().port}/index.html`);await p.waitForFunction('window.ok',null,{timeout:20000});return[n,p]};
+const [n0,p0]=await abre();const D=await p0.evaluate(()=>window.DUR);fs.writeFileSync(O+'/sons.json',JSON.stringify(await p0.evaluate(()=>window.SONS)));
+if(modo=='lista')console.log((await p0.evaluate(()=>window.LISTA)).map(x=>x.join('\t')).join('\n')+`\nTotal ${D} s`);
+else if(modo=='foto'){const u=await p0.evaluate(i=>window.frame(i),Math.round(+a*30));fs.writeFileSync(b,Buffer.from(u.split(',')[1],'base64'))}
+else{const T=Math.round(D*30),n=Math.ceil(T/300),nm=i=>`${O}/partes/c${String(i).padStart(3,'0')}`,F=[...Array(n).keys()].filter(i=>!fs.existsSync(nm(i)+'.mp4')),s=+(a||1),falhas=[];
+ await Promise.all([...Array(Math.min(4,Math.max(1,os.cpus().length)))].map(async()=>{let c;while((c=F.shift())!=null){const [nv,p]=await abre();const f=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-vf',`scale=${2*Math.round(960*s)}:${2*Math.round(540*s)}`,'-c:v','libx264','-preset','veryfast','-crf','19','-g','60','-pix_fmt','yuv420p',nm(c)+'.t.mp4'],{stdio:['pipe','inherit','inherit']});let ruim=0;
+  for(let i=c*300;i<Math.min(T,c*300+300);i++){try{const u=await p.evaluate(i=>window.frame(i),i);if(!f.stdin.write(Buffer.from(u.split(',')[1],'base64')))await new Promise(r=>f.stdin.once('drain',r))}catch(e){ruim++;console.log('QUADRO',i,e.message.slice(0,160))}}
+  f.stdin.end();await new Promise(r=>f.on('close',r));if(ruim)falhas.push(c);else fs.renameSync(nm(c)+'.t.mp4',nm(c)+'.mp4');console.log('parte',c+1,'de',n);await nv.close()}}));
+ if(falhas.length||erros){console.log('FALHOU: corrija as cenas e rode de novo. Partes:',falhas);process.exitCode=1}else{fs.writeFileSync(O+'/partes.txt',[...Array(n).keys()].map(i=>`file '${nm(i)}.mp4'`).join('\n'));execFileSync('ffmpeg',['-v','error','-y','-f','concat','-safe','0','-i',O+'/partes.txt','-c','copy',O+'/mudo.mp4']);console.log('pronto:',O+'/mudo.mp4')}}
+await n0.close();srv.close()})();

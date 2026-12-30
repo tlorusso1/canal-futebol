@@ -1,0 +1,31 @@
+# Título e capa
+
+Fazer os dois juntos, antes do roteiro final. A capa dá a emoção; o título dá o motivo e as palavras de busca.
+
+## Título
+- **Pergunta curta primeiro, busca depois:** `Did Karius Really Fail? Liverpool v Real Madrid, 2018 Champions League Final`.
+- O essencial cabe nos primeiros 40 caracteres: o celular corta o resto. O YouTube aceita até 100.
+- Usar o que se busca: jogador, times, campeonato e ano. Conferir a busca em vez de supor.
+- Não repetir o texto da capa e não responder à pergunta dela.
+- Não assumir a culpa no título se o vídeo a discute ("Karius's mistake" já condena).
+- Palavras que cabem na boca do público. Sem "shocking", "you won't believe", sem caixa alta gritando.
+- Conferir a gramática: com "did" o verbo fica na base ("Did Karius fail?", nunca "Does Karius failed?").
+- Só prometer o que o vídeo cumpre.
+
+Processo: escolher uma emoção → listar os títulos comuns sobre o assunto → escrever 5 com ângulo novo → olhar cortado em 40 caracteres → a pessoa escolhe.
+
+Títulos descartados no Karius e por quê:
+- longos demais, com a parte forte cortada no celular;
+- "Who really lost...": bom, mas demorava a dizer sobre quem era;
+- com Karius e Ramos juntos: os dois já estavam na capa.
+
+## Capa
+- 1280×720 ou maior, 16:9, menos de 2 MB.
+- No máximo quatro elementos e **um** texto de uma ou duas palavras. No Karius: goleiro, antagonista, taça e "EXCUSES?".
+- Rosto com emoção grande. Time reconhecível pela cor da camisa.
+- Objeto certo: a taça da competição e do ano certos.
+- Canto inferior direito livre, por causa da duração.
+- Olhar em 168×94. Se não se entende em dois segundos, simplificar.
+- Conferir quem perdeu e quem ganhou: a imagem não pode contar o contrário.
+- Foto de pessoa real: recorte, fundo e cor, sim. Mudar expressão, corpo ou ação, não.
+- Guardar o crédito de cada foto para a descrição.

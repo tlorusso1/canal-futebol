@@ -1,7 +1,8 @@
 # 01. Karius
 
-- `roteiro-en.txt`: texto falado no vídeo.
+*Did Karius Really Fail? Liverpool v Real Madrid, 2018 Champions League Final*
+
+- `pronto-para-postar/`: vídeo, capa, título, descrição, tags e legenda. Comece por `LEIA-ANTES-DE-POSTAR.md`.
+- `roteiro-en.txt`: o texto falado. É o modelo de roteiro do canal.
 - `fatos-e-fontes.md`: de onde veio cada afirmação.
-- `publicacao.md`: título, descrição, tags e o que conferir.
-- `capa/`: a capa.
-- `cenas/` e `ferramentas/`: código, para consulta. **Não roda sozinho**: faltam os clipes, as fotos, a voz, a música, os tempos da fala e o texto das páginas de jornal, que não podem ficar em repositório público.
+- `cenas/` e `ferramentas/`: o código usado neste vídeo, só para consulta. Não roda sozinho, porque fotos, clipes e páginas de terceiros não estão aqui. Para vídeos novos, use `skill/video-futebol/motor`.

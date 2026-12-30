@@ -1,15 +1,21 @@
-# Como usar pelo celular, com o Claude grátis
+# Como usar
 
+## 1. Postar o vídeo que já está pronto
+Abra `videos/01-karius/pronto-para-postar/LEIA-ANTES-DE-POSTAR.md`. Está tudo na mesma pasta.
+
+## 2. Criar o próximo, pelo celular, com o Claude grátis
 1. Entre em claude.ai pelo navegador e conecte o GitHub.
-2. Crie um projeto chamado "Canal de futebol" e anexe este repositório.
-3. Comece a conversa com:
+2. Crie um projeto "Canal de futebol" e anexe este repositório. Se pesar demais, escolha só as pastas `guia`, `skill` e o roteiro do Karius, sem o vídeo e a música.
+3. Copie o texto de `guia/PROMPT.md` e envie.
+4. Siga as etapas. Para guardar um texto: no GitHub, **Add file → Create new file**, colar e confirmar. O Claude grátis lê o repositório, mas não salva nele.
 
-> Leia README.md, guia/JEITO-DO-CANAL.md e videos/01-karius/. Quero fazer o próximo vídeo do canal. Me dê 5 ideias no mesmo estilo e espere eu escolher.
+**Opcional, instalar a skill:** em Configurações → Recursos (Capabilities), ligue a execução de código. Depois envie `skill/video-futebol.zip` na área de Skills ou Plugins. Pode ser mais fácil em um computador.
 
-4. Depois peça, uma etapa por vez: fatos com fontes, roteiro, título, descrição e tags.
-5. Para salvar: no GitHub, abra a pasta do vídeo, toque em **Add file → Create new file**, cole o texto e confirme. O Claude grátis lê o repositório, mas não salva nele.
-6. Quando o arquivo mudar aqui, atualize o repositório dentro do projeto do Claude.
+No grátis saem ideia, pesquisa, título, roteiro, plano de cenas, descrição e tags.
 
-## O que o plano grátis não faz
+## 3. Gerar a voz e o vídeo
+Precisa do Claude Code, que não vem no plano grátis (vem do Pro em diante), ou de alguém que já use. Abra este repositório no Claude Code e mande o mesmo prompt.
 
-Gerar a voz, montar e renderizar o vídeo. Isso precisa do Claude Code, que vem nos planos pagos, e de uma chave própria para a voz.
+A voz usa uma chave própria da OpenAI e tem custo. Guarde a chave nas configurações do ambiente, nunca no chat nem em arquivo.
+
+Outro caminho: você faz até o roteiro aprovado, salva aqui, e quem tem o Claude Code gera o vídeo.
