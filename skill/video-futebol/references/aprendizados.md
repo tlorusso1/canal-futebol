@@ -37,8 +37,9 @@ São decisões de quem dirige o canal, tomadas vendo cada versão. Ainda não h�
 | pancadas e "whoosh" | quase nada, bem baixo |
 
 ## Título e capa
-- Aprovado: `Did Karius Really Fail? Liverpool v Real Madrid, 2018 Champions League Final`.
-- Capa: os dois rostos, "EXCUSES?" e a taça da Champions.
+- Final: `Did Karius Really Lose the 2018 Champions League Final?`. O anterior (`Did Karius Really Fail? ...`) tinha resposta fácil: ele falhou, sim.
+- Capa: Ramos e Karius cara a cara, taça se partindo entre azul e vermelho, e "HIS FAULT?". Antes caíram: "EXCUSES?", fundo de cor com contorno branco, "K.O." e goleiro sem rosto num ringue (bonito, mas ninguém reconhecia).
+- Notícia recente que contraria o final feliz entra no vídeo. O 8 a 1 do Schalke entrou com fonte, e a história ficou mais honesta.
 - A pessoa prefere escolher entre opções, vendo título, capa e abertura juntos.
 
 ## Jeito de trabalhar

@@ -25,6 +25,7 @@
 | 8 | Oito defesas contra o Manchester United | Goalkeeper.com, aberta (cinco eram fáceis): https://www.goalkeeper.com/news-and-media/exclusives/post/karius-carabao-cup-final-statistical-review/ |
 | 9 | Contratado como concorrente; 13º lugar | Bundesliga, aberta: https://www.bundesliga.com/en/2bundesliga/news/loris-karius-joins-schalke-former-liverpool-newcastle-goalkeeper-30354 |
 | 9 | 30 jogos, 13 sem gol, melhor defesa; Bayern 58 jogos marcando; melhor em campo | Schalke, aberta: https://schalke04.de/en/tag/loris-karius-en/ |
+| 9 | Paderborn 8 a 1 Schalke em novembro de 2026; "I am ashamed"; Karius, único a assumir responsabilidade desde o primeiro dia | Goal, aberta (29/11/2026): https://www.goal.com/en-om/news/miron-muslic-blasts-schalke-squad-paderborn-debacle-loris-karius/bltaa179d1130492c92 |
 | 9 | Defesa no chute do Kane, 87, de fora da área | ESPN, aberta: https://www.espn.com/soccer/report/_/gameId/401884801 |
 | 10 | Hoffenheim: erro aos 10, pancada, paralisação, atendimento, substituição, sangue | Ruhr24, aberta: https://www.ruhr24.de/s04/schalke-04-loris-karius-news-diagnose-verletzung-kopf-wunde-miron-muslic-torwart-hoffenheim-s04-94580370.html · Goal, aberta: https://www.goal.com/en/news/horror-in-the-bundesliga-karius-and-gosens-injured-after-bloody-collision/bltf1d8d13778bf97e0 |
 

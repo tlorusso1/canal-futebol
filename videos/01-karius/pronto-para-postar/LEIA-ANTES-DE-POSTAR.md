@@ -2,7 +2,7 @@
 
 | Arquivo | Onde vai no YouTube |
 |---|---|
-| `karius-1080p.mp4` | o vídeo (9min11, 1080p) |
+| `karius-1080p.mp4` | o vídeo (9min29, 1080p) |
 | `capa.jpg` | miniatura |
 | `titulo.txt` | título |
 | `descricao.txt` | descrição (tem os créditos das fotos: não apagar) |
@@ -17,7 +17,7 @@
 3. Assistir inteiro no celular, com som.
 4. Pedir a alguém nativo que ouça o inglês. Isso ainda não foi feito.
 5. Reler as notícias de Klopp, de Karius e da seleção alemã no dia.
-6. Responder à pergunta do YouTube sobre conteúdo alterado ou sintético: a narração é voz sintética. Confirmar com o dono se os rostos da capa foram feitos com IA.
+6. Responder à pergunta do YouTube sobre conteúdo alterado ou sintético: a narração é voz sintética. O fundo e a taça da capa foram gerados com IA. Confirmar com o dono de onde vieram as fotos dos dois rostos.
 
 ## Risco conhecido
 O vídeo usa trechos curtos da BBC News e páginas de jornais, com a fonte na tela. Uma das fotos é de agência (EPA), dentro da página do jornal. Pode haver reclamação de direitos. Se acontecer, ver qual trecho foi apontado antes de decidir.
