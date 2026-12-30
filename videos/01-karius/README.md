@@ -1,6 +1,6 @@
 # 01. Karius
 
-*Did Karius Really Lose the 2018 Champions League Final?*
+*The Untold Story of Karius: Liverpool v Real Madrid, 2018 Champions League Final*
 
 - `pronto-para-postar/`: vídeo, capa, título, descrição, tags e legenda. Comece por `LEIA-ANTES-DE-POSTAR.md`.
 - `roteiro-en.txt`: o texto falado. É o modelo de roteiro do canal.

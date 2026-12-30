@@ -3,7 +3,7 @@
 Fazer os dois juntos, antes do roteiro final. A capa dá a emoção; o título dá o motivo e as palavras de busca.
 
 ## Título
-- **Pergunta curta primeiro, busca depois:** `Did Karius Really Lose the 2018 Champions League Final?`.
+- **Curiosidade e nome primeiro, busca depois:** `The Untold Story of Karius: Liverpool v Real Madrid, 2018 Champions League Final`. No celular o fim pode ser cortado; por isso o nome vem antes. Alternativa em pergunta: `Did Karius Really Lose the 2018 Champions League Final?`.
 - O essencial cabe nos primeiros 40 caracteres: o celular corta o resto. O YouTube aceita até 100.
 - Usar o que se busca: jogador, times, campeonato e ano. Conferir a busca em vez de supor.
 - Não repetir o texto da capa e não responder à pergunta dela.
@@ -21,7 +21,7 @@ Títulos descartados no Karius e por quê:
 
 ## Capa
 - 1280×720 ou maior, 16:9, menos de 2 MB.
-- No máximo quatro elementos e **um** texto de uma ou duas palavras. No Karius: Ramos, Karius, a taça se partindo e "HIS FAULT?".
+- No máximo quatro elementos e **um** texto de uma ou duas palavras. No Karius: o goleiro mergulhando de costas, a taça passando pelas mãos no lugar da bola, a silhueta de branco que chutou e "HIS FAULT?".
 - Tem que ter algo famoso que se reconheça na hora: rosto, camisa do time ou taça. Cena bonita com personagem anônimo não basta.
 - Rosto com emoção grande. Time reconhecível pela cor da camisa.
 - Objeto certo: a taça da competição e do ano certos.

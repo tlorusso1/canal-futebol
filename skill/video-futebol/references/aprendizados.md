@@ -37,8 +37,9 @@ São decisões de quem dirige o canal, tomadas vendo cada versão. Ainda não h�
 | pancadas e "whoosh" | quase nada, bem baixo |
 
 ## Título e capa
-- Final: `Did Karius Really Lose the 2018 Champions League Final?`. O anterior (`Did Karius Really Fail? ...`) tinha resposta fácil: ele falhou, sim.
-- Capa: Ramos e Karius cara a cara, taça se partindo entre azul e vermelho, e "HIS FAULT?". Antes caíram: "EXCUSES?", fundo de cor com contorno branco, "K.O." e goleiro sem rosto num ringue (bonito, mas ninguém reconhecia).
+- Final: `The Untold Story of Karius: Liverpool v Real Madrid, 2018 Champions League Final`. Antes caíram `Did Karius Really Fail? ...` (resposta fácil: ele falhou, sim) e `Did Karius Really Lose the 2018 Champions League Final?`.
+- Busca no NexLev, vídeos de esporte em inglês, resultado mediano contra a média do canal: Untold Story 0,69x; Who Really 0,48x; What Really Happened 0,45x; Blamed 0,45x; Never Ended 0,10x (só 17 vídeos). Amostra de até 40 por frase; não é taxa de clique.
+- Capa: goleiro anônimo de costas, gerado com IA, com a taça passando pelas mãos no lugar da bola, silhueta de branco e "HIS FAULT?". A cena explica a final sem entregar a virada. Opção 2: Ramos e Karius cara a cara com a taça. Antes caíram: "EXCUSES?", fundo de cor com contorno branco, "K.O." e goleiro sem rosto num ringue (bonito, mas sem ligação com a final).
 - Notícia recente que contraria o final feliz entra no vídeo. O 8 a 1 do Schalke entrou com fonte, e a história ficou mais honesta.
 - A pessoa prefere escolher entre opções, vendo título, capa e abertura juntos.
 
